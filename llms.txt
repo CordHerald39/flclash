@@ -1,0 +1,25 @@
+# flclash 独立资料站
+
+> flclash 独立资料站（flclashappp.com.cn）的站点导航与内容摘要，供 AI 检索端理解站点结构。
+
+## 页面
+
+- [关于与来源｜flclash](https://flclashappp.com.cn/about/): 了解本站的资料边界、更新方式和上游来源。页面仅作独立参考，版本、系统要求和菜单名称请以当前公开发布页与设备提示为准。
+- [下载更新flclash时如何匹配系统架构与安装包来源｜flclash 独立指南](https://flclashappp.com.cn/articles/article-1/): 独立资料站指南：判断flclash安装包来源可靠性，匹配Windows、macOS、Linux、Android的系统架构，更新前备份配置，下载后校验文件，失败时按步骤排查。
+- [Clash配置兼容边界与导入前备份指南｜flclash 独立指南](https://flclashappp.com.cn/articles/article-2/): 独立资料站整理Clash常见配置格式的兼容边界，说明导入前如何备份、验证与排查，帮助你在flclashappp.com.cn场景下安全操作。页面仅作独立参考，版本、系统要求和菜单名称请以当前公开发布页与设备提示为准。
+- [flclash安装后导入订阅并完成浏览器代理验证｜flclash 独立指南](https://flclashappp.com.cn/articles/article-3/): 面向flclash新用户的实操指南：从安装后导入订阅链接，到在浏览器中完成代理连通性验证，包含备份与常见失败排查步骤，强调来源判断与系统兼容准备。页面仅作独立参考，版本、系统要求和菜单名称请以当前公开发布页与设备提示为准。
+- [flclash 启动异常、端口冲突与白屏：日志和缓存的排查顺序｜flclash 独立指南](https://flclashappp.com.cn/articles/article-4/): flclash 打不开、端口被占用或界面白屏时，按先读日志、再查端口、最后清缓存的顺序逐层排查，附验证方法与失败后的下一步。页面仅作独立参考，版本、系统要求和菜单名称请以当前公开发布页与设备提示为准。
+- [下载入口｜flclash](https://flclashappp.com.cn/download/): 按系统、架构和公开来源核对安装文件。页面仅作独立参考，版本、系统要求和菜单名称请以当前公开发布页与设备提示为准。
+- [常见问题｜flclash 独立教程](https://flclashappp.com.cn/guide/faq/): 把反复遇到的问题拆成可以验证的动作，并保留每次复测结果。 页面内容以当前公开发布页和设备提示为准。页面仅作独立参考，版本、系统要求和菜单名称请以当前公开发布页与设备提示为准。
+- [导入已有配置｜flclash 独立教程](https://flclashappp.com.cn/guide/import/): 按订阅、二维码或配置文件的实际入口完成导入，并用状态、数量和日志验证结果。 页面内容以当前公开发布页和设备提示为准。页面仅作独立参考，版本、系统要求和菜单名称请以当前公开发布页与设备提示为准。
+- [flclash 使用教程｜安装、导入与排障](https://flclashappp.com.cn/guide/): 从安装、配置导入到连接排查，按设备任务整理可复现的使用步骤。本站为独立资料站。页面仅作独立参考，版本、系统要求和菜单名称请以当前公开发布页与设备提示为准。
+- [第一次安装｜flclash 独立教程](https://flclashappp.com.cn/guide/install/): 从系统条件、安装来源和启动状态开始，完成一次可回退的首次安装。 页面内容以当前公开发布页和设备提示为准。页面仅作独立参考，版本、系统要求和菜单名称请以当前公开发布页与设备提示为准。
+- [连接问题排查｜flclash 独立教程](https://flclashappp.com.cn/guide/troubleshoot/): 从现象记录开始，逐项检查权限、代理模式、端口、DNS 和网络环境。 页面内容以当前公开发布页和设备提示为准。页面仅作独立参考，版本、系统要求和菜单名称请以当前公开发布页与设备提示为准。
+- [flclash 下载与使用教程｜独立资料站](https://flclashappp.com.cn/): 从安装包架构、配置格式到订阅导入、浏览器验证和白屏排查，所有步骤集中在一个独立资料站。 集中提供下载判断、安装、配置导入和故障排查教程。页面仅作独立参考，版本、系统要求和菜单名称请以当前公开发布页与设备提示为准。
+- [隐私说明｜flclash](https://flclashappp.com.cn/privacy/): 本站的访问与内容边界说明。页面仅作独立参考，版本、系统要求和菜单名称请以当前公开发布页与设备提示为准。
+- [版本记录｜flclash](https://flclashappp.com.cn/release-notes/): 记录版本判断、迁移准备和更新前检查。页面仅作独立参考，版本、系统要求和菜单名称请以当前公开发布页与设备提示为准。
+
+## 说明
+
+- 本站内容为独立整理的资料与操作步骤，版本与界面以官方公开发布页为准。
+- Sitemap: https://flclashappp.com.cn/sitemap.xml
